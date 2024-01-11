@@ -1,6 +1,6 @@
 # C#-ohjelmoijan työasema
 
-Työasema on toteutettu **VMware**-virtuaalikoneen avulla. Siinä on **seuraavat asetukset:** 
+Työasema on toteutettu **VMware**-virtuaalikoneen avulla. Siinä on seuraavat asetukset: 
 
 | Asetus | Arvo |
 |---|---|
