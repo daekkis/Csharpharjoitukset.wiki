@@ -25,10 +25,10 @@ Virtuaalikoneeseen asennettiin seuraavat **sovellukset:**
 |---|---|---|
 ShareX | Kuvaruutukaappaus ja kuvien editointi | [ShareX linkki](https://getsharex.com/)
 Draw.io | Kaavioiden piirto-ohjelma | [Draw.io linkki](https://github.com/jgraph/drawio-desktop/releases/tag/v22.1.18)
-Github desktop | Työpöytäsovellus versiohallintaan | `https://desktop.github.com/`
-Visual Studio Code | Koodieditori | `https://code.visualstudio.com/download`
-Git | Versiohallintaohjelma | `https://git-scm.com/`
-
+Github desktop | Työpöytäsovellus versiohallintaan | [Github desktop linkki](https://desktop.github.com/)
+Visual Studio Code | Koodieditori | [VS code linkki](https://code.visualstudio.com/download)
+Git | Versiohallintaohjelma | [Git linkki](https://git-scm.com/)
+Visual Studio Community edition | Microsoft kehitysympäristö C#-ohjelmointiin | [VS community edition linkki](https://visualstudio.microsoft.com/vs/community/)
 
 
 
