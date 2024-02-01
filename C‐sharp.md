@@ -29,7 +29,7 @@ double | kaksoistarkkuuden liukuluku | tarkkuus max 17 numeroa
 > :bulb: Kokonaislukuja on useita. Jos haluaa pelkästään positiivisia lukuja voi lisätä tietotyypin eteen u-kirjaimen (unsigned, etumerkitön). Tämän eteen voi vielä lisätä n-kirjaimen (native), jolloin saadaan käyttöjärjestelmän maksimi.
 
 
-
+https://github.com/TiViOpetus/CsharpHarjoitukset.wiki.git
 
 
 
