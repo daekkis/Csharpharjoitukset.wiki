@@ -34,5 +34,3 @@ double | kaksoistarkkuuden liukuluku | tarkkuus max 17 numeroa
 
 
 
-
-
